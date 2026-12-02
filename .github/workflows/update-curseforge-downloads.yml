@@ -1,0 +1,44 @@
+name: Update CurseForge downloads
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: curseforge-downloads-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-downloads:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Refresh CurseForge download cache
+        env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY || secrets.CF_API_KEY }}
+        run: |
+          if [ -z "$CURSEFORGE_API_KEY" ]; then
+            echo "::error::Set the CURSEFORGE_API_KEY or CF_API_KEY repository Actions secret."
+            exit 1
+          fi
+          node scripts/update-curseforge-downloads.mjs
+
+      - name: Commit download data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/curseforge-downloads.json data/curseforge-downloads-badge.json
+          if git diff --staged --quiet; then
+            echo "No CurseForge download changes."
+          else
+            git commit -m "chore(curseforge): refresh cached download stats"
+            git pull --rebase
+            git push
+          fi
