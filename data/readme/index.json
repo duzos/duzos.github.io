@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:25:45.920Z",
+  "generatedAt": "2026-12-09T19:38:53.203Z",
   "readmes": {
     "duzos__space": {
       "repo": "duzos/space"
@@ -43,17 +43,23 @@
     "amblelabs__regeneration": {
       "repo": "amblelabs/regeneration"
     },
-    "duzos__mobspawners": {
-      "repo": "duzos/mobspawners"
-    },
     "amblelabs__stargate": {
       "repo": "amblelabs/stargate"
     },
-    "pavatus__sakitus": {
-      "repo": "pavatus/sakitus"
+    "duzos__mobeditor": {
+      "repo": "Duzos/mobeditor"
     },
-    "duzos__origin-regen": {
-      "repo": "Duzos/origin-regen"
+    "duzos__mobspawners": {
+      "repo": "duzos/mobspawners"
+    },
+    "duzos__originlife": {
+      "repo": "Duzos/originlife"
+    },
+    "whocraft__tardisrefined": {
+      "repo": "Whocraft/TardisRefined"
+    },
+    "duzos__vortex-manipulator": {
+      "repo": "Duzos/vortex-manipulator"
     },
     "duzos__superhero": {
       "repo": "duzos/superhero"
@@ -67,23 +73,17 @@
     "duzos__animation-mc": {
       "repo": "Duzos/animation-mc"
     },
-    "duzos__originlife": {
-      "repo": "Duzos/originlife"
-    },
-    "whocraft__tardisrefined": {
-      "repo": "Whocraft/TardisRefined"
-    },
-    "duzos__mobeditor": {
-      "repo": "Duzos/mobeditor"
+    "pavatus__sakitus": {
+      "repo": "pavatus/sakitus"
     },
     "amblelabs__k9-mod": {
       "repo": "amblelabs/k9-mod"
     },
-    "duzos__vortex-manipulator": {
-      "repo": "Duzos/vortex-manipulator"
-    },
     "amblelabs__ait": {
       "repo": "amblelabs/ait"
+    },
+    "duzos__origin-regen": {
+      "repo": "Duzos/origin-regen"
     }
   }
 }
