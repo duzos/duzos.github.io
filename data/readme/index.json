@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:14:01.645Z",
+  "generatedAt": "2026-12-13T20:35:35.432Z",
   "readmes": {
     "duzos__space": {
       "repo": "duzos/space"
@@ -46,8 +46,35 @@
     "duzos__originlife": {
       "repo": "Duzos/originlife"
     },
+    "duzos__mobspawners": {
+      "repo": "duzos/mobspawners"
+    },
+    "duzos__origin-regen": {
+      "repo": "Duzos/origin-regen"
+    },
+    "amblelabs__k9-mod": {
+      "repo": "amblelabs/k9-mod"
+    },
+    "duzos__animation-mc": {
+      "repo": "Duzos/animation-mc"
+    },
     "duzos__fakeplayer": {
       "repo": "Duzos/fakeplayer"
+    },
+    "amblelabs__ait": {
+      "repo": "amblelabs/ait"
+    },
+    "amblelabs__stargate": {
+      "repo": "amblelabs/stargate"
+    },
+    "pavatus__sakitus": {
+      "repo": "pavatus/sakitus"
+    },
+    "duzos__cheesy": {
+      "repo": "Duzos/cheesy"
+    },
+    "duzos__superhero": {
+      "repo": "duzos/superhero"
     },
     "duzos__mobeditor": {
       "repo": "Duzos/mobeditor"
@@ -57,33 +84,6 @@
     },
     "duzos__vortex-manipulator": {
       "repo": "Duzos/vortex-manipulator"
-    },
-    "duzos__superhero": {
-      "repo": "duzos/superhero"
-    },
-    "duzos__animation-mc": {
-      "repo": "Duzos/animation-mc"
-    },
-    "duzos__mobspawners": {
-      "repo": "duzos/mobspawners"
-    },
-    "duzos__origin-regen": {
-      "repo": "Duzos/origin-regen"
-    },
-    "duzos__cheesy": {
-      "repo": "Duzos/cheesy"
-    },
-    "amblelabs__stargate": {
-      "repo": "amblelabs/stargate"
-    },
-    "pavatus__sakitus": {
-      "repo": "pavatus/sakitus"
-    },
-    "amblelabs__ait": {
-      "repo": "amblelabs/ait"
-    },
-    "amblelabs__k9-mod": {
-      "repo": "amblelabs/k9-mod"
     }
   }
 }
